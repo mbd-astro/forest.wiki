@@ -17,10 +17,12 @@ This is a place to collect resourced that support the _development_ of forest. L
 
 - [GitHub Discussion](https://github.com/mbd-astro/forest/discussions) For general high-level/meta discussions related to the forest project. Please direct any bug reports or feature requests to [Issues](https://github.com/mbd-astro/forest/issues)
 
-- (mbd internal) [mbd-astro GitHub Project](https://github.com/orgs/mbd-astro/projects/3/views/2?groupedBy%5BcolumnId%5D=Milestone) is for internal project management issue tracking & development milestones.
-    - Please reach out to us directly if you are unauthorized to view this and and would like to.
+## Internal tools
+These tools are intended for use within the Purdue Multi-Body Dynamics Research Group, in particular during the initial development phase. If you do not have access and believe you should, please contact us directl.y.
 
-- (mbd internal) [mbd-astro team](https://github.com/orgs/mbd-astro/teams/forest-developers): This internal team page may be used for announcements and/or high-level/meta discussions about the project. Please reach out if you are a member of the Multi-Body Dynamics Research group and do not currently have access.
+- (mbd internal) [mbd-astro GitHub Project](https://github.com/orgs/mbd-astro/projects/3/views/2?groupedBy%5BcolumnId%5D=Milestone) is for internal project management issue tracking & development milestones.
+
+- (mbd internal) [mbd-astro team](https://github.com/orgs/mbd-astro/teams/forest-developers): This internal team page may be used for announcements and/or high-level/meta discussions about the project.
 
 
 > "And into the `forest` I go, to lose my mind and find my soul."
