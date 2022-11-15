@@ -2,7 +2,23 @@ Welcome to the forest wiki!
 
 This is a place to collect resourced that support _development_ of this project. 
 
-A rule of thumb: if a resource or piece of documentation is intended to help the **developers** of forest, put it here. If it's intended to help **users**, put it in the user guide (location TBD).
+# Organization Tools
+
+- [GitHub Issues](https://github.com/mbd-astro/forest/issues) are used to track individual development tasks, features, bugs, etc.
+   - Please try to use appropriate milestones/tags when creating issues. 
+   - Milestones identify task priorities for when we anticipate incorporating into the project
+   - Issue-specific discussions should occur here
+   - [help wanted](https://github.com/mbd-astro/forest/labels/help%20wanted) and [good first issue](https://github.com/mbd-astro/forest/labels/good%20first%20issue) are good places to start for people looking to contribute
+
+- User Guide: TBD
+
+- [GitHub Wiki](https://github.com/mbd-astro/forest/wiki) is for documenting helpful resources for forest developers (like this page!) 
+    - A rule of thumb: if a resource or piece of documentation is intended to help the **developers** of forest, put it in the wiki. If it's intended to help **users**, put it in the user guide
+
+- [GitHub Project](https://github.com/orgs/mbd-astro/projects/3/views/2?groupedBy%5BcolumnId%5D=Milestone) is for internal project management issue tracking & development milestones.
+    - Please reach out to us directly if you are unauthorized to view this and and would like to.
+
+- [mbd-astro team](https://github.com/orgs/mbd-astro/teams/forest-developers): This internal team page may be used for announcements and/or high-level/meta discussions about the project. Please reach out if you are a member of the Multi-Body Dynamics Research group and do not currently have access.
 
 
 > "And into the `forest` I go, to lose my mind and find my soul."
